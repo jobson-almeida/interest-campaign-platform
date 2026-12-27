@@ -1,6 +1,23 @@
-# API REST com Node.js, TypeScript, Prisma e Clean Architecture
+# Interest Campaign Platform
 
-API REST para estudo de Node.js, TypeScript e Prisma, organizada com princípios de Clean Architecture. O projeto disponibiliza operações de cadastro, consulta, atualização e exclusão para interesses, usuários, posts e campanhas, com persistência em PostgreSQL e documentação interativa em Swagger.
+API REST para gerenciamento de campanhas segmentadas por interesses, desenvolvida com Node.js, TypeScript e Prisma e organizada com princípios de Clean Architecture.
+
+A plataforma foi concebida para conectar participantes ou públicos aos interesses associados às campanhas. Esse modelo pode representar voluntários inscritos em ações sociais, consumidores interessados em conteúdos e ofertas ou outros públicos que precisam ser relacionados a campanhas específicas.
+
+O projeto disponibiliza operações de cadastro, consulta, atualização e exclusão para interesses, usuários, posts e campanhas, com persistência em PostgreSQL e documentação interativa em Swagger.
+
+## Visão do domínio
+
+O domínio é formado por quatro recursos principais:
+
+- **Interesses:** temas ou categorias usados para segmentar usuários e campanhas.
+- **Usuários:** participantes, clientes ou voluntários que informam seus interesses.
+- **Campanhas:** ações com nome, texto, público por interesses, período de duração e status.
+- **Posts:** publicações associadas aos usuários da plataforma.
+
+Uma campanha pode estar relacionada a um ou mais interesses e possuir uma data inicial e uma data final. Essa combinação permite representar cenários de marketing, ações sociais, campanhas de voluntariado, comunicação dirigida ou divulgação de conteúdo segmentado.
+
+O projeto não representa necessariamente uma rede comunitária: os usuários podem ser voluntários, consumidores ou participantes de uma ação. As publicações podem ser usadas como atualizações, interações ou conteúdo vinculado a esse público.
 
 ## Funcionalidades
 
@@ -15,11 +32,11 @@ API REST para estudo de Node.js, TypeScript e Prisma, organizada com princípios
 ## Tecnologias
 
 - Node.js 24
-- TypeScript 5
+- TypeScript 7
 - Express 5
-- Prisma 6
+- Prisma 7
 - PostgreSQL
-- Vitest 3
+- Vitest 5
 - Swagger UI
 - Docker e Docker Compose
 
