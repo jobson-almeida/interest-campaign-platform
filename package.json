@@ -11,9 +11,6 @@
   },
   "author": "",
   "license": "ISC",
-  "overrides": {
-    "effect": "3.22.6"
-  },
   "devDependencies": {
     "@testcontainers/postgresql": "^12.2.3",
     "@types/express": "^5.0.6",
@@ -34,5 +31,11 @@
     "module-alias": "^2.3.5",
     "pg": "^8.23.1",
     "swagger-ui-express": "^5.0.1"
+  },
+  "overrides": {
+    "prisma": {
+      "mysql2": "^3.25.0"
+    },
+    "effect": "^3.22.1"
   }
 }
