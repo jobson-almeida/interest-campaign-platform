@@ -51,7 +51,7 @@ describe("Campaign entity", () => {
       status: true,
     }
 
-    expect(() => Campaign.create(input.name, input.text, input.interests, input.startTime, input.endTime, input.status)).toThrow(new InvalidObjectError("Invalid name field content: set a name"))
+    expect(() => Campaign.create(input.name, input.text, input.interests, input.startTime, input.endTime, input.status)).toThrow(new InvalidObjectError("Invalid name"))
   })
 
   test("rejects a campaign with empty text", () => {
@@ -64,7 +64,7 @@ describe("Campaign entity", () => {
       status: true,
     }
 
-    expect(() => Campaign.create(input.name, input.text, input.interests, input.startTime, input.endTime, input.status)).toThrow(new InvalidObjectError("Invalid text field content: set a text"))
+    expect(() => Campaign.create(input.name, input.text, input.interests, input.startTime, input.endTime, input.status)).toThrow(new InvalidObjectError("Invalid text"))
   })
 
   test("rejects a campaign with an invalid interest id", () => {
