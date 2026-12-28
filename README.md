@@ -91,13 +91,7 @@ Os formatos de entrada e saída de cada rota estão descritos no Swagger UI.
 
 ## Executar os testes
 
-Com os serviços em execução, acesse o container da aplicação:
-
-```bash
-docker compose exec application bash
-```
-
-Em seguida, execute:
+Com os serviços em execução, execute:
 
 ```bash
 npm test
